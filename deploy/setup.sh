@@ -36,11 +36,11 @@ sudo npm install -g pm2
 # --- Configure PostgreSQL ---
 echo "🗄️  Configuring PostgreSQL..."
 sudo -u postgres psql <<EOF
-CREATE USER AHC_user WITH PASSWORD 'AHC_pass_2026';
-CREATE DATABASE AHC_db OWNER AHC_user;
-GRANT ALL PRIVILEGES ON DATABASE AHC_db TO AHC_user;
-\c AHC_db
-GRANT ALL ON SCHEMA public TO AHC_user;
+CREATE USER jerney_user WITH PASSWORD 'jerney_pass_2026';
+CREATE DATABASE jerney_db OWNER jerney_user;
+GRANT ALL PRIVILEGES ON DATABASE jerney_db TO jerney_user;
+\c jerney_db
+GRANT ALL ON SCHEMA public TO jerney_user;
 EOF
 
 echo "✅ PostgreSQL configured"
